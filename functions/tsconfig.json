@@ -6,7 +6,15 @@
     "strict": true,
     "noEmit": true,
     "skipLibCheck": true,
-    "types": ["node"]
+    "types": [
+      "node"
+    ]
   },
-  "include": ["src", "../shared"]
+  "include": [
+    "src",
+    "../shared"
+  ],
+  "exclude": [
+    "../shared/**/*.test.ts"
+  ]
 }
